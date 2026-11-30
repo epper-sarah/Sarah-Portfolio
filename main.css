@@ -1,0 +1,123 @@
+/* Sarah Epper - Portfolio Stylesheet */
+/* General Page Styling */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f6fa;
+  color: #333333;
+  line-height: 1.6;
+}
+/* Header */
+header {
+  background-color: #243b53;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+/* Main Content */
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+/* Sections */
+section {
+  background-color: white;
+  margin-bottom: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 30px 10px rgba(0, 0, 0, 0.08);
+}
+h2 {
+  color: #243b53;
+  border-bottom: 3px solid #8db9df;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+/* About Me */
+#about p {
+  font-size: 1.05rem;
+}
+/* Projects Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th {
+  background-color: #243b53;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+td {
+  padding: 14px;
+  border-bottom: 1px solid #dddddd
+}
+tr:nth-child(even) {
+background-color: #f2f6fa;
+}
+tr:hover {
+  background-color: #e4eef7;
+}
+/* Project Links */
+td a {
+  color: #245b8f;
+  font-weight: bold;
+  text-decoration: none;
+}
+td a:hover {
+  text-decoration: underline;
+}
+/* Skills List */
+#skills ul {
+  padding-left: 25px;
+}
+#skills li {
+  margin-bottom: 10px;
+}
+/* Footer */
+footer {
+  background-color: #243b53;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* Tablet and Cellphone Layout */
+@media screen and (max-width: 768px) {
+
+header {
+  padding: 30px 15px;
+}
+header h1 {
+  font-size: 2rem;
+}
+main {
+  margin: 20px auto;
+  padding: 0 12px;
+}
+section {
+  padding: 20px;
+}
+table {
+  display: block;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 10px;
+  font-size: 0.9rem;
+}
